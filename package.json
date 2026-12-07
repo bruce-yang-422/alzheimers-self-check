@@ -1,9 +1,0 @@
-{
-  "name": "alzheimers-self-check",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Privacy-first brain health self-check",
-  "scripts": {
-    "build": "node scripts/build-site.mjs"
-  }
-}

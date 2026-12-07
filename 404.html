@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#16332c">
+  <title>找不到頁面｜阿茲海默症自我檢測</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #16332c;
+      background: #edf3ef;
+      font-family: system-ui, "Microsoft JhengHei", sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      display: grid;
+      min-height: 100svh;
+      place-items: center;
+      padding: 1.25rem;
+    }
+    .panel {
+      width: min(100%, 34rem);
+      padding: clamp(1.5rem, 6vw, 3.5rem);
+      border: 1px solid #cbd8cf;
+      border-radius: 1rem;
+      background: #fffdf8;
+    }
+    .site { display: flex; align-items: center; gap: .75rem; font-weight: 700; }
+    .site svg { flex: none; }
+    .error-code { margin: 1.5rem 0 .125rem; color: #3f6a58; font-weight: 750; }
+    h1 { margin: 0; font-size: clamp(1.75rem, 5vw, 2.75rem); line-height: 1.2; }
+    .links { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; margin-top: 1.5rem; }
+    a { color: #16332c; text-underline-offset: .2em; }
+    .primary { display: inline-block; padding: .7rem 1rem; border-radius: .45rem; background: #16332c; color: #fff; font-weight: 700; text-decoration: none; }
+    a:focus-visible { outline: 3px solid #936409; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="panel" aria-labelledby="error-title">
+      <div class="site">
+        <svg width="38" height="38" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#16332c"/>
+          <path d="M16 7c-3-3-7-1-8 2-3 1-4 4-3 7-1 3 1 6 4 7 1 3 5 4 7 1 2 3 6 2 7-1 3-1 5-4 4-7 1-3 0-6-3-7-1-3-5-5-8-2Z" fill="none" stroke="#fffdf8" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M16 22c-2-2-6-4-6-7 0-3 4-4 6-1 2-3 6-2 6 1 0 3-4 5-6 7Z" fill="#efbd58"/>
+        </svg>
+        <span>阿茲海默症自我檢測</span>
+      </div>
+      <p class="error-code">404 · <span lang="en">Page not found</span></p>
+      <h1 id="error-title">找不到這個頁面</h1>
+      <p>網址可能有誤，或頁面已移動。你可以回首頁選擇問卷，或查看腦健康衛教的研究來源。</p>
+      <div class="links">
+        <a class="primary" href="https://bruce-yang-422.github.io/alzheimers-self-check/">返回首頁</a>
+        <a href="https://bruce-yang-422.github.io/alzheimers-self-check/#sources">查看研究來源</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
