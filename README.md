@@ -1,27 +1,45 @@
-# Alzheimer's Self-Check
+# 阿茲海默症自我檢測
 
-A privacy-first, browser-only brain health self-check for Traditional Chinese readers.
+繁體中文 · [English](README.en.md)
 
-## Project structure
+Alzheimer's Self-Check
 
-```text
-alzheimers-risk-check/
-├── .openai/
-│   └── hosting.json
-├── assets/
-│   ├── css/
-│   │   └── styles.css
-│   └── js/
-│       └── app.js
-├── index.html
-├── README.md
-└── 阿茲海默症風險測驗文獻研究.md
-```
+快速了解潛在風險與日常保健建議
 
-## Local preview
+這是一個腦健康衛教網站，協助使用者盤點可改善的健康因素，或整理已察覺的記憶與日常生活變化。網站預設為繁體中文，也可切換英語、印尼語、越南語、泰語、日語、韓語與簡體中文。網站使用 HTML、CSS 與 JavaScript，可在支援 JavaScript 的瀏覽器執行，無需帳號或後端服務。
 
-Serve the repository root with any static HTTP server. No third-party runtime dependency is required. The root-first structure is compatible with static hosts that deploy directly from the default branch.
+## 如何使用
 
-## Privacy and scope
+開啟網站後，點選最符合您目前情況的問卷卡片，即可開始答題。
 
-All answers are processed in the browser and are not transmitted or stored. This site is for health education only and does not provide medical diagnosis or individual disease prediction.
+- **擔心未來的失智風險**：回答 3 題背景資料和 15 題健康生活題。結果分開列出年齡與家族病史、健康關注項目、待確認事項及保健建議。
+- **已注意到記憶或生活能力改變**：回答 8 題認知與日常功能題。結果依作答提供觀察或就醫提醒，可請熟悉近況的家人一起填寫。
+
+完成後可選擇「列印行動摘要」，透過瀏覽器列印或另存為 PDF。
+
+## 在本機開啟
+
+直接用瀏覽器開啟 [index.html](index.html)，或以任意靜態網頁伺服器提供專案根目錄。若已在 VS Code 安裝 Live Server，可用它開啟首頁，專案設定的連接埠為 `5501`。
+
+## 部署
+
+GitHub Pages 可從指定分支的 `/(root)` 發布。啟用分支部署後，推送至該分支即可觸發更新，無需建置。
+
+## 研究依據與使用限制
+
+問卷依公開研究與衛教資料自行編製，未經臨床驗證。報告反映本次作答，可作為與醫療人員討論的參考。本站未提供個人罹病機率，也不能用於確診或排除疾病。
+
+作答僅在目前頁面的瀏覽器記憶體中處理，網站不會上傳或永久儲存答案。
+
+研究引用收錄在網站的「研究來源與使用限制」區塊。
+
+- [醫療免責聲明](DISCLAIMER.md)
+- [隱私說明](PRIVACY.md)
+
+## 維護與回報
+
+本檔為繁體中文主檔。請先更新本檔，並在同一筆變更中同步更新 [英文版 README](README.en.md) 的對應段落。
+
+題目與選項在 [questions.js](assets/js/questions.js)，保健建議在 [recommendations.js](assets/js/recommendations.js)，問卷流程與結果規則在 [app.js](assets/js/app.js)。
+
+如發現介面或內容問題，可在儲存庫的 Issues 功能啟用時回報。請附上瀏覽器、操作步驟與預期結果，並移除截圖中的健康資料或其他個人資訊。
