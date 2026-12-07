@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="阿茲海默症自我檢測：快速了解可改善的腦健康面向與日常保健建議。所有資料只在您的裝置上處理。">
+  <meta name="theme-color" content="#18352f">
+  <title>阿茲海默症自我檢測｜Alzheimer's Self-Check</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="回到首頁">
+      <span class="brand-mark" aria-hidden="true">心</span>
+      <span><strong>腦健康自我檢測</strong><small>Brain health self-check</small></span>
+    </a>
+    <nav aria-label="主要導覽">
+      <a href="#how-it-works">如何運作</a>
+      <a href="#daily-care">日常保健</a>
+      <button class="lang-button" type="button" data-lang-toggle aria-label="切換語言">EN</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Brain health, made approachable</p>
+        <h1>阿茲海默症<br><em>自我檢測</em></h1>
+        <p class="english-title">Alzheimer's Self-Check</p>
+        <p class="subtitle">快速了解潛在風險與日常保健建議<br><span>Quick Risk Self-Check and Daily Wellness Tips</span></p>
+        <div class="hero-actions">
+          <button class="button primary" type="button" data-start>開始自我檢測</button>
+          <a class="button secondary" href="#how-it-works">先了解如何運作</a>
+        </div>
+        <p class="privacy-note"><span aria-hidden="true">●</span> 約 3 分鐘・不需登入・資料不會離開您的裝置</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="brain-shape"><span>今天的小改變<br>是明日的保護力</span></div>
+        <span class="leaf leaf-one"></span><span class="leaf leaf-two"></span><span class="leaf leaf-three"></span>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="重要資訊">
+      <div><strong>14</strong><span>項可改善因子<br>2024 Lancet 架構</span></div>
+      <div><strong>100%</strong><span>瀏覽器本機處理<br>不儲存健康資料</span></div>
+      <div><strong>非診斷</strong><span>協助整理方向<br>不能取代醫療評估</span></div>
+    </section>
+
+    <section class="intro section" id="how-it-works">
+      <div class="section-heading"><p class="eyebrow">A gentle first step</p><h2>先看見可以改變的地方</h2></div>
+      <p class="lead">這不是記憶力考試，也不會預測您是否「一定會」罹病。我們依據國際研究，協助您盤點生活、健康與感官照護，找出值得優先行動的方向。</p>
+      <div class="step-grid">
+        <article><span>01</span><h3>回答生活近況</h3><p>選擇最貼近近期狀態的答案，不需要準備健檢報告。</p></article>
+        <article><span>02</span><h3>看懂重點面向</h3><p>結果以「持續保持、留意、優先處理」呈現，不製造假精準。</p></article>
+        <article><span>03</span><h3>帶走行動清單</h3><p>取得適合日常執行的建議，也能列印後與醫療人員討論。</p></article>
+      </div>
+    </section>
+
+    <section class="assessment section" id="assessment" hidden>
+      <div class="assessment-top">
+        <button class="text-button" type="button" data-close>結束檢測</button>
+        <p>腦健康盤點</p><span data-step-label>1 / 8</span>
+      </div>
+      <div class="progress" aria-hidden="true"><span data-progress></span></div>
+      <form id="check-form">
+        <fieldset data-step="0">
+          <legend><small>開始之前</small>目前最符合您的情況是？</legend>
+          <label class="choice"><input type="radio" name="path" value="wellness" required><span><strong>我想了解日常如何保養腦健康</strong><small>沒有明顯功能改變，以預防與健康管理為主</small></span></label>
+          <label class="choice"><input type="radio" name="path" value="concern"><span><strong>我或家人近期注意到持續的改變</strong><small>例如記憶、判斷或處理日常事務變得困難</small></span></label>
+          <aside class="notice"><strong>網站免責聲明</strong><br>本網站僅提供一般健康知識、風險自我檢測及日常保健建議，不提供醫療診斷、治療或專業醫療意見。檢測結果僅供參考，不代表實際罹病機率，亦不能作為確診或排除疾病之依據。如有健康疑慮，請諮詢合格醫療專業人員。</aside>
+        </fieldset>
+        <fieldset data-step="1" hidden><legend><small>動起來</small>您每週有多少規律身體活動？</legend>
+          <label class="choice"><input type="radio" name="activity" value="0" required><span><strong>規律且充足</strong><small>每週至少 150 分鐘中等強度活動，並包含肌力活動</small></span></label>
+          <label class="choice"><input type="radio" name="activity" value="1"><span><strong>偶爾活動</strong><small>有散步或運動，但尚未固定或未達上述程度</small></span></label>
+          <label class="choice"><input type="radio" name="activity" value="2"><span><strong>大多久坐</strong><small>很少運動，或因身體狀況不便活動</small></span></label>
+        </fieldset>
+        <fieldset data-step="2" hidden><legend><small>心血管健康</small>血壓、血糖與膽固醇的管理情況？</legend>
+          <label class="choice"><input type="radio" name="vascular" value="0" required><span><strong>定期檢查且控制穩定</strong><small>有依醫囑追蹤或治療</small></span></label>
+          <label class="choice"><input type="radio" name="vascular" value="1"><span><strong>知道有偏高，正在改善</strong><small>已有就醫、用藥或調整生活</small></span></label>
+          <label class="choice"><input type="radio" name="vascular" value="2"><span><strong>尚未檢查或未妥善控制</strong><small>不確定數值，或曾被提醒但沒有持續追蹤</small></span></label>
+        </fieldset>
+        <fieldset data-step="3" hidden><legend><small>聽見與看見</small>聽力與視力是否影響日常？</legend>
+          <label class="choice"><input type="radio" name="senses" value="0" required><span><strong>沒有困擾，或已妥善矯正</strong><small>眼鏡、助聽器或治療能滿足日常需要</small></span></label>
+          <label class="choice"><input type="radio" name="senses" value="1"><span><strong>偶爾感到吃力</strong><small>談話、看字或夜間活動有些困難</small></span></label>
+          <label class="choice"><input type="radio" name="senses" value="2"><span><strong>明顯影響日常，尚未處理</strong><small>經常聽不清或看不清，尚未評估或矯正</small></span></label>
+        </fieldset>
+        <fieldset data-step="4" hidden><legend><small>連結與學習</small>您的社交與認知活動如何？</legend>
+          <label class="choice"><input type="radio" name="connection" value="0" required><span><strong>經常與人互動，也持續學習</strong><small>每週有交流、興趣或需要動腦的活動</small></span></label>
+          <label class="choice"><input type="radio" name="connection" value="1"><span><strong>偶爾有，但不固定</strong><small>有可聯繫的人或興趣，只是近期較少</small></span></label>
+          <label class="choice"><input type="radio" name="connection" value="2"><span><strong>經常感到孤單或少有刺激</strong><small>很少與人交流，也缺少喜歡投入的活動</small></span></label>
+        </fieldset>
+        <fieldset data-step="5" hidden><legend><small>情緒與睡眠</small>過去兩週的心情與休息狀態？</legend>
+          <label class="choice"><input type="radio" name="mood" value="0" required><span><strong>大致穩定</strong><small>情緒與睡眠沒有持續影響生活</small></span></label>
+          <label class="choice"><input type="radio" name="mood" value="1"><span><strong>偶爾低落或睡不好</strong><small>有些困擾，但仍能維持多數日常活動</small></span></label>
+          <label class="choice"><input type="radio" name="mood" value="2"><span><strong>持續低落、失去興趣或睡眠困擾</strong><small>已影響生活、人際或工作</small></span></label>
+        </fieldset>
+        <fieldset data-step="6" hidden><legend><small>菸酒與頭部保護</small>下列哪項最符合您？</legend>
+          <label class="choice"><input type="radio" name="habits" value="0" required><span><strong>不吸菸，飲酒節制並重視安全</strong><small>騎車戴安全帽，也留意居家防跌</small></span></label>
+          <label class="choice"><input type="radio" name="habits" value="1"><span><strong>有一項值得改善</strong><small>例如仍吸菸、飲酒偏多或曾有跌倒風險</small></span></label>
+          <label class="choice"><input type="radio" name="habits" value="2"><span><strong>有多項值得改善</strong><small>希望獲得戒菸、減酒或安全方面的協助</small></span></label>
+        </fieldset>
+        <fieldset data-step="7" hidden><legend><small>日常功能變化</small>近一年是否出現持續、且比過去明顯的改變？</legend>
+          <p class="question-help">請由熟悉近況的家人一起回答會更可靠。這不是 AD8 量表，也不作診斷。</p>
+          <label class="choice"><input type="radio" name="change" value="0" required><span><strong>沒有明顯改變</strong><small>日常事務、判斷與記憶大致和過去相同</small></span></label>
+          <label class="choice"><input type="radio" name="change" value="1"><span><strong>偶爾發生，但不確定是否持續</strong><small>可先記錄發生時間與情境，並請家人協助觀察</small></span></label>
+          <label class="choice"><input type="radio" name="change" value="3"><span><strong>有持續且影響日常的改變</strong><small>例如重複詢問、判斷或處理熟悉事務變得困難</small></span></label>
+        </fieldset>
+        <div class="form-actions"><button class="button secondary" type="button" data-back disabled>上一步</button><button class="button primary" type="button" data-next>下一步</button></div>
+      </form>
+    </section>
+
+    <section class="results section" id="results" hidden aria-live="polite">
+      <div class="result-hero"><p class="eyebrow">Your brain health snapshot</p><h2>您的腦健康行動地圖</h2><p data-result-summary></p></div>
+      <div class="result-grid" data-result-cards></div>
+      <aside class="care-callout" data-care-callout></aside>
+      <div class="result-actions"><button class="button primary" type="button" onclick="window.print()">列印行動摘要</button><button class="button secondary" type="button" data-restart>重新檢測</button></div>
+    </section>
+
+    <section class="wellness section" id="daily-care">
+      <div class="section-heading"><p class="eyebrow">Small steps, real direction</p><h2>讓保護力長在日常裡</h2></div>
+      <div class="wellness-grid">
+        <article class="wellness-feature"><span aria-hidden="true">走</span><h3>規律動，也練肌力</h3><p>從能安全做到的強度開始，把走路、肌力和平衡活動安排進每週生活。</p></article>
+        <article><span aria-hidden="true">聊</span><h3>保持真實連結</h3><p>固定和一位朋友通話、參加社區活動，或和家人一起學新事物。</p></article>
+        <article><span aria-hidden="true">聽</span><h3>照顧聽力與視力</h3><p>聽不清、看不清不只是老化小事；及早檢查並使用合適的矯正工具。</p></article>
+        <article><span aria-hidden="true">量</span><h3>追蹤血管指標</h3><p>和醫療人員確認血壓、血糖、LDL 膽固醇與體重的個人管理目標。</p></article>
+      </div>
+    </section>
+
+    <section class="evidence section">
+      <div><p class="eyebrow">Evidence, not destiny</p><h2>風險因子不是命運</h2></div>
+      <p>2024 Lancet 委員會整理 14 項可改變因子；「約 45%」是群體層級的理論估算，不能套用成個人的下降幅度。本工具只協助整理可行動方向，不進行認知測驗或疾病預測。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>阿茲海默症自我檢測</strong><span>Alzheimer's Self-Check</span></div>
+    <p>若您或家人觀察到持續的認知或日常功能改變，請諮詢家庭醫學科、神經內科、精神科或失智共同照護中心。</p>
+    <small>本網站僅提供一般健康知識、風險自我檢測及日常保健建議，不提供醫療診斷、治療或專業醫療意見。檢測結果僅供參考，不代表實際罹病機率，亦不能作為確診或排除疾病之依據。如有健康疑慮，請諮詢合格醫療專業人員。</small>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Deployment-only output
+dist/
+outputs/
+
+# Local tools
+.DS_Store
+Thumbs.db
