@@ -87,6 +87,8 @@ const staticMessages = {
   '.wellness h2': 'care',
   '.evidence h2': 'sources',
   '[data-research-note]': 'researchNote',
+  '[data-guide-link-title]': 'guideLinkTitle',
+  '[data-guide-link-summary]': 'guideLinkSummary',
   '[data-faq-purpose]': 'faqPurpose',
   '[data-faq-scope]': 'faqScope',
   '[data-footer-site]': 'site',
