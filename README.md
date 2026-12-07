@@ -56,8 +56,11 @@
 ## 專案結構
 
 ```text
-alzheimers-risk-check/
+alzheimers-self-check/
 ├── index.html                                # 網站主頁（首頁、問卷、結果摘要、日常保健、FAQ、免責／隱私彈窗）
+├── 404.html                                  # 自訂找不到頁面
+├── dementia-guide.html                       # 失智風險因子與就醫觀察指南
+├── CNAME                                     # GitHub Pages 自訂網域
 ├── sitemap.xml                               # 搜尋引擎網站地圖
 ├── .nojekyll                                 # 停用 GitHub Pages Jekyll 處理，直接提供靜態檔案
 ├── .gitignore                                # Git 忽略清單
@@ -65,32 +68,22 @@ alzheimers-risk-check/
 ├── README.en.md                              # 英文說明文件
 ├── DISCLAIMER.md                             # 醫療免責聲明
 ├── PRIVACY.md                                # 隱私與資料處理說明
-├── assets/
-│   ├── css/
-│   │   ├── styles.css                        # 全站設計系統、導覽列、首頁、內容區塊、彈窗與響應式樣式
-│   │   └── assessment.css                    # 問卷流程、表單驗證提示、結果儀表板與列印專用樣式
-│   ├── js/
-│   │   ├── app.js                            # 問卷流程控制、語系切換、優先度計算、結果渲染與彈窗互動
-│   │   ├── questions.js                      # 繁體中文題庫（A01–A03 背景、B01–B15 健康因子、C01–C08 認知變化）
-│   │   ├── recommendations.js                # 各健康因子對應之繁體中文日常保健建議
-│   │   └── locales.js                        # 8 語系介面文案、題目、選項、建議、風險說明與免責／隱私彈窗內容
-│   ├── icons/
-│   │   ├── brain-health.svg                  # 品牌 SVG 標誌
-│   │   ├── brain-health.png                  # 品牌 PNG 圖示
-│   │   ├── brain-health.ico                  # 瀏覽器頁籤 Favicon
-│   │   ├── activity.svg                      # 日常保健圖示：規律活動
-│   │   ├── connection.svg                    # 日常保健圖示：社交互動
-│   │   ├── senses.svg                        # 日常保健圖示：聽力與視力
-│   │   ├── vascular.svg                      # 日常保健圖示：血管健康
-│   │   └── wellness-banner.svg               # 保健區塊裝飾橫幅 SVG
-│   └── images/
-│       ├── family-notebook-banner.png        # 「如何使用結果」區塊橫幅插圖
-│       ├── park-companions-banner.png        # 「日常腦健康建議」區塊橫幅插圖
-│       ├── brain-health-collage-banner.png   # 腦健康主題拼貼橫幅插圖
-│       ├── social-preview.jpg                # 社群分享預覽圖（Open Graph / Twitter Card）
-│       └── social-preview.svg                # 社群分享預覽圖原始檔
-└── .vscode/
-    └── settings.json                         # VS Code Live Server 預設連接埠（5501）
+└── assets/
+    ├── css/
+    │   ├── styles.css                        # 全站樣式
+    │   └── assessment.css                    # 問卷、結果與列印樣式
+    ├── js/
+    │   ├── app.js                            # 問卷流程、語系切換與結果
+    │   ├── questions.js                      # 繁體中文題庫
+    │   ├── recommendations.js                # 保健建議
+    │   └── locales.js                        # 八語內容
+    ├── icons/                                # 品牌標誌、分頁圖示與 SVG 圖示
+    └── images/
+        ├── family-notebook-banner.png        # 如何使用結果
+        ├── park-companions-banner.png        # 日常腦健康建議
+        ├── brain-health-collage-banner.png   # 研究來源
+        ├── social-preview.jpg                # 社群分享預覽圖
+        └── social-preview.svg                # 社群分享預覽圖原稿
 ```
 
 ## 研究依據與使用限制

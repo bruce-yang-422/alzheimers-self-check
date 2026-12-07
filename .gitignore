@@ -1,9 +1,12 @@
-# Deployment-only output
-dist/
-outputs/
+# Generated output at the repository root
+/dist/
+/outputs/
 
-# Local tools
+# Local editor and hosting settings
 /.vscode/
 /.openai/
+
+# Operating system files
 .DS_Store
 Thumbs.db
+Desktop.ini

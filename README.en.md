@@ -56,8 +56,11 @@ This project is designed for direct root static deployment. Configure GitHub Pag
 ## Project structure
 
 ```text
-alzheimers-risk-check/
+alzheimers-self-check/
 ├── index.html                                # Main page (hero, assessment, results, daily care, FAQ, legal modal)
+├── 404.html                                  # Custom not-found page
+├── dementia-guide.html                       # Dementia risk factors and when to seek care
+├── CNAME                                     # GitHub Pages custom domain
 ├── sitemap.xml                               # Search engine sitemap
 ├── .nojekyll                                 # Disables Jekyll processing on GitHub Pages
 ├── .gitignore                                # Git ignore rules
@@ -65,32 +68,22 @@ alzheimers-risk-check/
 ├── README.en.md                              # English README
 ├── DISCLAIMER.md                             # Medical disclaimer (Traditional Chinese)
 ├── PRIVACY.md                                # Privacy and data-handling notice (Traditional Chinese)
-├── assets/
-│   ├── css/
-│   │   ├── styles.css                        # Global design system, header, hero, sections, modal, responsive rules
-│   │   └── assessment.css                    # Questionnaire workspace, validation feedback, results, print styles
-│   ├── js/
-│   │   ├── app.js                            # Assessment state flow, i18n switching, scoring, rendering, modals
-│   │   ├── questions.js                      # Source question bank (A01–A03 background, B01–B15 health, C01–C08 cognition)
-│   │   ├── recommendations.js                # Source daily wellness recommendations by health factor
-│   │   └── locales.js                        # Translations for UI, questions, tips, risk copy & modals (8 languages)
-│   ├── icons/
-│   │   ├── brain-health.svg                  # Brand SVG logo
-│   │   ├── brain-health.png                  # Brand PNG icon
-│   │   ├── brain-health.ico                  # Browser favicon
-│   │   ├── activity.svg                      # Daily care icon: physical activity
-│   │   ├── connection.svg                    # Daily care icon: social connection
-│   │   ├── senses.svg                        # Daily care icon: hearing & vision
-│   │   ├── vascular.svg                      # Daily care icon: vascular health
-│   │   └── wellness-banner.svg               # Decorative wellness SVG banner
-│   └── images/
-│       ├── family-notebook-banner.png        # Editorial banner for "Using your results"
-│       ├── park-companions-banner.png        # Editorial banner for "Everyday brain health"
-│       ├── brain-health-collage-banner.png   # Brain health collage banner
-│       ├── social-preview.jpg                # Social sharing preview image (Open Graph / Twitter Card)
-│       └── social-preview.svg                # Social sharing preview vector source
-└── .vscode/
-    └── settings.json                         # VS Code Live Server default port (5501)
+└── assets/
+    ├── css/
+    │   ├── styles.css                        # Site-wide styles
+    │   └── assessment.css                    # Questionnaire, results and print styles
+    ├── js/
+    │   ├── app.js                            # Questionnaire flow, language selection and results
+    │   ├── questions.js                      # Traditional Chinese question bank
+    │   ├── recommendations.js                # Wellness recommendations
+    │   └── locales.js                        # Content in eight languages
+    ├── icons/                                # Brand artwork, favicon and SVG icons
+    └── images/
+        ├── family-notebook-banner.png        # Using your results
+        ├── park-companions-banner.png        # Everyday brain health
+        ├── brain-health-collage-banner.png   # Research sources
+        ├── social-preview.jpg                # Social sharing preview
+        └── social-preview.svg                # Editable social preview artwork
 ```
 
 ## Research references and limitations

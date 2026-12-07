@@ -17,13 +17,32 @@
   <meta property="og:image" content="https://bruce-yang-422.github.io/alzheimers-self-check/assets/images/social-preview.jpg">
   <title>失智風險因子與就醫觀察指南｜阿茲海默症自我檢測</title>
   <style>
-    .guide { max-width: 48rem; overflow-wrap: break-word; }
-    .guide section { margin-top: 2.25rem; }
-    .guide h1 { font-size: clamp(1.85rem, 5vw, 3rem); line-height: 1.25; }
-    .guide h2 { font-size: clamp(1.25rem, 3vw, 1.65rem); }
-    .guide section p { margin: .7rem 0; }
-    .guide a { text-underline-offset: .2em; }
-    .guide a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .guide-header { background: var(--surface-sage); border-bottom: 1px solid var(--line); }
+    .guide-header .container { padding-block: clamp(1.5rem, 5vw, 3.5rem); }
+    .guide-home { display: inline-flex; align-items: center; gap: .55rem; font-weight: 650; }
+    .guide-hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; margin-top: 1.25rem; }
+    .guide-hero h1 { margin: 0; max-width: 15em; font-size: clamp(1.8rem, 4vw, 3.15rem); line-height: 1.25; text-wrap: balance; }
+    .guide-hero p { margin: .85rem 0 0; color: var(--ink-soft); }
+    .guide-hero img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: var(--radius-md); }
+    .guide-layout { display: grid; grid-template-columns: minmax(11rem, .65fr) minmax(0, 2.35fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: start; padding-block: 2rem 3.5rem; }
+    .guide-nav { padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+    .guide-nav strong { display: block; margin: 0 .45rem .4rem; }
+    .guide-nav ul { margin: 0; padding: 0; list-style: none; }
+    .guide-nav a { display: block; padding: .4rem .45rem; }
+    .guide-article { display: grid; gap: 1rem; min-width: 0; }
+    .guide-article section { padding: clamp(1rem, 3vw, 1.7rem); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); scroll-margin-top: 1rem; overflow-wrap: break-word; }
+    .guide-article h2 { margin: 0 0 .65rem; font-size: clamp(1.2rem, 2.7vw, 1.6rem); line-height: 1.4; }
+    .guide-article p { margin: .65rem 0 0; }
+    .guide-article .guide-highlight { padding: .75rem .9rem; border-inline-start: 3px solid var(--green); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; background: var(--surface-sage); }
+    .guide-article .guide-sources { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin-top: 1rem; padding-top: .65rem; border-top: 1px solid var(--line); font-size: .9rem; }
+    .guide-header a, .guide-layout a { color: var(--green-hover); text-underline-offset: .2em; }
+    .guide-header a:focus-visible, .guide-layout a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    @media (max-width: 680px) {
+      .guide-hero, .guide-layout { grid-template-columns: 1fr; gap: 1rem; }
+      .guide-layout { padding-block: 1rem 2rem; }
+      .guide-hero img { aspect-ratio: 3 / 1; }
+      .guide-nav ul { display: flex; flex-wrap: wrap; }
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -47,36 +66,60 @@
   </script>
 </head>
 <body>
-  <main class="guide container section">
-    <p><a href="./">阿茲海默症自我檢測首頁</a></p>
-    <h1>失智風險因子與就醫觀察指南</h1>
-    <p>如果你想了解未來的失智風險，可以從可調整的因素著手。如果你或家人已注意到記憶、思考或日常功能的變化，應優先整理變化並與醫療專業人員討論。</p>
+  <header class="guide-header">
+    <div class="container">
+      <a class="guide-home" href="./">
+        <img src="assets/icons/brain-health.svg" width="32" height="32" alt="">
+        阿茲海默症自我檢測首頁
+      </a>
+      <div class="guide-hero">
+        <div>
+          <h1>失智風險因子與就醫觀察指南</h1>
+          <p>如果你想了解未來的失智風險，可以從可調整的因素著手。如果你或家人已注意到記憶、思考或日常功能的變化，應優先整理變化並與醫療專業人員討論。</p>
+        </div>
+        <img src="assets/images/brain-health-collage-banner.png" width="2172" height="724" alt="" decoding="async">
+      </div>
+    </div>
+  </header>
+
+  <main class="guide-layout container">
+    <nav class="guide-nav" aria-label="指南章節">
+      <strong>指南章節</strong>
+      <ul>
+        <li><a href="#alzheimers-and-dementia">阿茲海默症與失智症</a></li>
+        <li><a href="#modifiable-risk">可調整的風險因子</a></li>
+        <li><a href="#when-to-seek-care">何時考慮就醫</a></li>
+        <li><a href="#questionnaire-scope">如何解讀問卷</a></li>
+      </ul>
+    </nav>
+    <article class="guide-article">
 
     <section id="alzheimers-and-dementia" aria-labelledby="definition-title">
       <h2 id="definition-title">阿茲海默症和失智症有什麼差別？</h2>
       <p>失智症描述的是記憶、思考或其他認知能力下降，且已影響日常生活的狀況。阿茲海默症是失智症最常見的原因，其他疾病也可能造成失智。因此針對各類失智症的風險研究，不能直接當成個人罹患阿茲海默症的估計。</p>
-      <p><a href="https://www.cdc.gov/alzheimers-dementia/about/">美國 CDC：認識失智症</a></p>
+      <p class="guide-sources"><a href="https://www.cdc.gov/alzheimers-dementia/about/">美國 CDC：認識失智症</a></p>
     </section>
 
     <section id="modifiable-risk" aria-labelledby="risk-title">
       <h2 id="risk-title">為什麼要留意血壓、活動量和聽力？</h2>
       <p>《Lancet》2024 年委員會彙整了 14 項可能調整的失智風險因子，包括中年期高血壓、高 LDL 膽固醇、身體活動不足與聽力損失。這些研究可用來選擇行動，例如和醫療人員討論血壓追蹤、安排可持續的活動，或評估尚未處理的聽力問題。</p>
-      <p>報告所估算的約 45% 是在特定假設下，從人口層級推算可能預防或延後的失智病例比例。它不能解讀為個人改變習慣後，罹病機率就會下降 45%。</p>
-      <p><a href="https://doi.org/10.1016/S0140-6736(24)01296-0">《Lancet》2024 年委員會原始報告</a> · <a href="https://www.who.int/publications-detail-redirect/9789240123557">WHO 認知退化與失智風險降低指引</a></p>
+      <p class="guide-highlight">報告所估算的約 45% 是在特定假設下，從人口層級推算可能預防或延後的失智病例比例。它不能解讀為個人改變習慣後，罹病機率就會下降 45%。</p>
+      <p class="guide-sources"><a href="https://doi.org/10.1016/S0140-6736(24)01296-0">《Lancet》2024 年委員會原始報告</a> <a href="https://www.who.int/publications-detail-redirect/9789240123557">WHO 認知退化與失智風險降低指引</a></p>
     </section>
 
     <section id="when-to-seek-care" aria-labelledby="care-title">
       <h2 id="care-title">哪些記憶或生活變化值得就醫討論？</h2>
       <p>若記憶變化反覆出現、逐漸加重，或影響原本熟悉的事情，例如繳費、前往熟悉地點或獨立安排日常，建議安排專業評估。就醫前可記下何時開始、發生頻率，以及需要別人協助的具體例子。</p>
-      <p><a href="https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html">美國 CDC：阿茲海默症的徵兆與症狀</a></p>
+      <p class="guide-sources"><a href="https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html">美國 CDC：阿茲海默症的徵兆與症狀</a></p>
     </section>
 
     <section id="questionnaire-scope" aria-labelledby="scope-title">
       <h2 id="scope-title">如何看本站的問卷結果？</h2>
       <p>健康路徑有 18 題，用於盤點背景資料與可改善因素。結果上的低、中、高指改善行動的優先度。認知路徑有 8 題，用於整理近 6 個月的變化、生活影響及就醫提醒。</p>
       <p>本站使用自行編製、未經臨床驗證的衛教問卷。結果不能診斷或排除疾病，也不提供個人罹病機率。可以列印摘要，供自己閱讀或與醫療人員討論。</p>
-      <p><a href="./#top">選擇問卷</a> · <a href="DISCLAIMER.md">醫療免責聲明</a> · <a href="PRIVACY.md">隱私說明</a></p>
+      <p class="guide-sources"><a href="./#top">選擇問卷</a> <a href="DISCLAIMER.md">醫療免責聲明</a> <a href="PRIVACY.md">隱私說明</a></p>
     </section>
+    </article>
   </main>
 </body>
 </html>
