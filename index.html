@@ -3,7 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="阿茲海默症自我檢測：快速了解可改善的腦健康面向與日常保健建議。所有資料只在您的裝置上處理。">
+  <meta name="description" content="用兩份腦健康問卷盤點可調整的失智風險因子，或整理記憶與日常功能變化。提供個人化衛教與可列印摘要，答案僅在裝置處理。">
+  <link rel="canonical" href="https://bruce-yang-422.github.io/alzheimers-self-check/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="阿茲海默症自我檢測">
+  <meta property="og:title" content="阿茲海默症自我檢測｜腦健康衛教">
+  <meta property="og:description" content="盤點可調整的失智風險因子，或整理記憶與日常功能變化。結果提供衛教與行動建議，不能作為診斷。">
+  <meta property="og:url" content="https://bruce-yang-422.github.io/alzheimers-self-check/">
+  <meta property="og:image" content="https://bruce-yang-422.github.io/alzheimers-self-check/assets/images/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="阿茲海默症自我檢測，深綠背景搭配腦形與金色愛心">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="阿茲海默症自我檢測｜腦健康衛教">
+  <meta name="twitter:description" content="盤點可調整的失智風險因子，整理記憶與日常功能變化。">
+  <meta name="twitter:image" content="https://bruce-yang-422.github.io/alzheimers-self-check/assets/images/social-preview.jpg">
+  <meta name="twitter:image:alt" content="阿茲海默症自我檢測，深綠背景搭配腦形與金色愛心">
   <meta name="theme-color" content="#16332c">
   <link rel="icon" type="image/x-icon" href="assets/icons/brain-health.ico">
   <title>阿茲海默症自我檢測｜Alzheimer’s Self-Check</title>
@@ -13,6 +31,30 @@
   <script src="assets/js/recommendations.js" defer></script>
   <script src="assets/js/locales.js" defer></script>
   <script src="assets/js/app.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://bruce-yang-422.github.io/alzheimers-self-check/#webpage",
+    "url": "https://bruce-yang-422.github.io/alzheimers-self-check/",
+    "name": "阿茲海默症自我檢測",
+    "alternateName": "Alzheimer’s Self-Check",
+    "inLanguage": "zh-Hant",
+    "description": "繁體中文腦健康衛教問卷，協助盤點可調整的失智風險因子、整理認知與日常生活變化，並提供可列印的行動摘要。",
+    "about": ["阿茲海默症", "失智症風險因子", "腦健康衛教"],
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://bruce-yang-422.github.io/alzheimers-self-check/assets/images/social-preview.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "citation": [
+      "https://doi.org/10.1016/S0140-6736(24)01296-0",
+      "https://www.ncbi.nlm.nih.gov/books/NBK623908/",
+      "https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html"
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳至主要內容</a>
@@ -112,7 +154,7 @@
       </div>
     </section>
 
-    <section class="assessment-section section" id="assessment" hidden>
+    <section class="assessment-section section" id="assessment" hidden data-nosnippet>
       <div class="container">
         <div class="assessment">
           <div class="assessment-top">
@@ -139,7 +181,7 @@
       </div>
     </section>
 
-    <section class="results section" id="results" hidden aria-live="polite">
+    <section class="results section" id="results" hidden aria-live="polite" data-nosnippet>
       <div class="container">
         <div class="result-hero" data-result-hero>
           <h2 data-result-title>您的腦健康摘要</h2>
@@ -246,6 +288,12 @@
 
         <div class="faq-list">
           <details class="faq-item">
+            <summary data-faq-purpose>這份自我檢測可以告訴我什麼？</summary>
+            <div class="faq-body">
+              <p data-faq-scope>18 題問卷用來盤點可調整的失智風險因子，8 題問卷用來整理記憶與日常功能變化。結果可以列印，不能診斷阿茲海默症或估算個人罹病機率。</p>
+            </div>
+          </details>
+          <details class="faq-item">
             <summary data-risk-copy="11">阿茲海默症和失智症有什麼關係？</summary>
             <div class="faq-body">
               <p data-risk-copy="12">失智症是多種疾病可能造成的認知與日常功能退化，阿茲海默症是常見原因之一。</p>
@@ -277,12 +325,29 @@
       <div class="footer-bottom">
         <small class="footer-disclaimer" data-footer-disclaimer>本網站僅提供一般健康知識、風險自我檢測及日常保健建議，不提供醫療診斷、治療或專業醫療意見。檢測結果僅供參考，不代表實際罹病機率，亦不能作為確診或排除疾病之依據。如有健康疑慮，請諮詢合格醫療專業人員。</small>
         <div class="footer-links">
-          <a href="DISCLAIMER.md" target="_blank" rel="noopener noreferrer">醫療免責聲明</a>
+          <button type="button" class="footer-link" data-modal="disclaimer">醫療免責聲明</button>
           <span aria-hidden="true">·</span>
-          <a href="PRIVACY.md" target="_blank" rel="noopener noreferrer">隱私說明</a>
+          <button type="button" class="footer-link" data-modal="privacy">隱私說明</button>
         </div>
       </div>
     </div>
   </footer>
+
+  <dialog class="info-modal" id="info-modal" aria-labelledby="info-modal-title">
+    <div class="info-modal-card">
+      <div class="info-modal-header">
+        <h2 id="info-modal-title" data-modal-title></h2>
+        <button type="button" class="modal-icon-close" data-modal-close aria-label="關閉">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="info-modal-body" data-modal-body></div>
+      <div class="info-modal-footer">
+        <button type="button" class="button primary" data-modal-close data-modal-close-label>關閉</button>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>

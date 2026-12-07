@@ -906,15 +906,111 @@ html[lang]:not([lang="zh-Hant"]):not([lang="zh-Hans"]) .hero h1 {
   color: #b7cbc3;
 }
 
-.footer-links a {
+.footer-links a,
+.footer-link {
+  padding: 0;
+  border: 0;
+  background: transparent;
   color: #e4efe9;
   text-decoration: underline;
   text-underline-offset: 0.22em;
   transition: color 0.18s ease;
 }
 
-.footer-links a:hover {
+.footer-links a:hover,
+.footer-link:hover {
   color: #f4cb6e;
+}
+
+/* ==========================================================================
+   Info Modal Dialog (Disclaimer & Privacy)
+   ========================================================================== */
+
+.info-modal {
+  width: min(calc(100% - 2rem), 540px);
+  max-height: min(85vh, 640px);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 24px 64px rgba(22, 51, 44, 0.24);
+  overflow: hidden;
+}
+
+.info-modal::backdrop {
+  background: rgba(22, 51, 44, 0.48);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.info-modal-card {
+  display: flex;
+  flex-direction: column;
+  max-height: min(85vh, 640px);
+}
+
+.info-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.35rem 1.5rem 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.info-modal-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.modal-icon-close {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--paper);
+  color: var(--ink-soft);
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.modal-icon-close:hover {
+  background: var(--surface-sage);
+  color: var(--ink);
+}
+
+.info-modal-body {
+  padding: 1.35rem 1.5rem;
+  overflow-y: auto;
+  display: grid;
+  gap: 0.95rem;
+}
+
+.info-modal-body p {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: var(--ink-soft);
+}
+
+.info-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem 1.5rem 1.35rem;
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.info-modal-footer .button {
+  min-height: 42px;
+  min-width: 96px;
+  padding: 0.55rem 1.25rem;
 }
 
 /* ==========================================================================

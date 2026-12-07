@@ -546,6 +546,7 @@
   .evidence,
   .dementia-faq,
   .site-footer,
+  .info-modal,
   .result-actions {
     display: none !important;
   }

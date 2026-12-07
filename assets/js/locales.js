@@ -297,6 +297,8 @@ const localizedQuestions = {
 
 const languageOrder = ['zh-Hant', 'en', 'id', 'vi', 'th', 'ja', 'ko', 'zh-Hans'];
 const messages = {
+  faqPurpose: ["這份自我檢測可以告訴我什麼？", "What can this self-check tell me?", "Apa yang bisa saya ketahui dari cek mandiri ini?", "Bài tự kiểm tra này cho tôi biết điều gì?", "แบบสำรวจนี้บอกอะไรได้บ้าง?", "このセルフチェックで何が分かりますか？", "이 자가 점검으로 무엇을 알 수 있나요?", "这份自查可以告诉我什么？"],
+  faqScope: ["18 題問卷用來盤點可調整的失智風險因子，8 題問卷用來整理記憶與日常功能變化。結果可以列印，不能診斷阿茲海默症或估算個人罹病機率。", "The 18-question review covers modifiable dementia risk factors. The 8-question review helps you describe changes in memory and daily function. You can print the summary. It cannot diagnose Alzheimer’s disease or predict individual risk.", "Kuesioner 18 pertanyaan meninjau faktor risiko demensia yang dapat diubah. Kuesioner 8 pertanyaan mencatat perubahan ingatan dan aktivitas sehari-hari. Hasil dapat dicetak dan tidak digunakan untuk mendiagnosis Alzheimer atau memprediksi risiko pribadi.", "Bảng hỏi 18 câu rà soát các yếu tố nguy cơ sa sút trí tuệ có thể thay đổi. Bảng hỏi 8 câu giúp ghi lại thay đổi về trí nhớ và sinh hoạt. Có thể in kết quả, nhưng không dùng để chẩn đoán Alzheimer hay dự báo nguy cơ cá nhân.", "แบบสอบถาม 18 ข้อช่วยทบทวนปัจจัยเสี่ยงต่อภาวะสมองเสื่อมที่ปรับเปลี่ยนได้ ส่วนแบบสอบถาม 8 ข้อช่วยบันทึกความเปลี่ยนแปลงด้านความจำและชีวิตประจำวัน พิมพ์ผลได้ แต่ใช้วินิจฉัยอัลไซเมอร์หรือทำนายความเสี่ยงส่วนบุคคลไม่ได้", "18問で改善可能な認知症のリスク要因を確認し、8問で記憶や日常生活の変化を整理できます。結果は印刷できますが、アルツハイマー病の診断や個人の発症予測には使えません。", "18문항은 개선할 수 있는 치매 위험 요인을, 8문항은 기억과 일상생활의 변화를 살펴봅니다. 결과를 인쇄할 수 있지만 알츠하이머병 진단이나 개인의 발병 위험 예측에는 사용할 수 없습니다.", "18 题问卷用于梳理可调整的痴呆风险因素，8 题问卷用于整理记忆和日常功能变化。结果可以打印，不能诊断阿尔茨海默病或预测个人患病风险。"],
   reportGuide: ["如何看這份衛教報告", "How to read your health report", "Cara membaca laporan kesehatan", "Cách đọc báo cáo sức khỏe", "วิธีอ่านรายงานสุขภาพ", "健康レポートの読み方", "건강 보고서 읽는 법", "如何阅读这份健康报告"],
   nextAction: ["我可以怎麼做", "What I can do", "Apa yang bisa saya lakukan", "Tôi có thể làm gì", "สิ่งที่ฉันทำได้", "自分でできること", "내가 할 수 있는 일", "我可以怎么做"],
   myAnswer: ["我的回答", "My answer", "Jawaban saya", "Câu trả lời của tôi", "คำตอบของฉัน", "自分の回答", "내 응답", "我的回答"],
@@ -336,4 +338,136 @@ const messages = {
   background: ["基本資料","Background","Informasi umum","Thông tin chung","ข้อมูลพื้นฐาน","基本情報","기본 정보","基本信息"],
   period: ["近 6 個月，與以往相比","Past 6 months compared with before","Dalam 6 bulan terakhir dibandingkan sebelumnya","Trong 6 tháng qua, so với trước đây","ในช่วง 6 เดือนที่ผ่านมา เมื่อเทียบกับก่อนหน้านี้","この6か月を以前と比較","최근 6개월을 이전과 비교","近 6 个月，与以往相比"],
   selectOption: ["請先選擇一個選項再繼續。","Please select an option to continue.","Silakan pilih salah satu jawaban untuk melanjutkan.","Vui lòng chọn một phương án để tiếp tục.","กรุณาเลือกคำตอบก่อนดำเนินการต่อ","続行するには選択肢を1つ選んでください。","계속하려면 항목을 하나 선택해 주세요.","请先选择一个选项再继续。"],
+  closeDialog: ["關閉","Close","Tutup","Đóng","ปิด","閉じる","닫기","关闭"],
+};
+
+const legalDocuments = {
+  "zh-Hant": {
+    disclaimer: {
+      title: "醫療免責聲明",
+      paragraphs: [
+        "本網站提供阿茲海默症與其他失智症的健康教育、生活習慣自我檢視及一般保健資訊。問卷依公開研究與衛教資料自行編製，未經臨床驗證。",
+        "結果不得用於醫療診斷、疾病篩檢、個人罹病機率預測、治療決策或排除疾病。如有記憶、思考或日常生活能力的變化，請諮詢合格醫療專業人員。請勿因使用本站而延誤就醫或自行改變治療。"
+      ]
+    },
+    privacy: {
+      title: "隱私說明",
+      paragraphs: [
+        "本站無須登入，也不要求姓名、電話或電子郵件。答覆只在瀏覽器目前的頁面記憶體內處理，沒有送往伺服器、加入網址或寫入瀏覽器儲存空間。重新開始、結束問卷或關閉頁面會清除這份作答。",
+        "本站未載入第三方分析追蹤。若使用列印或另存 PDF，檔案由您自行管理。"
+      ]
+    }
+  },
+  "en": {
+    disclaimer: {
+      title: "Medical disclaimer",
+      paragraphs: [
+        "This website provides health education, lifestyle self-review, and general wellness information related to Alzheimer’s disease and other forms of dementia. The questionnaires were created from published research and public health materials and have not been clinically validated.",
+        "Results must not be used for medical diagnosis, disease screening, individual risk prediction, treatment decisions, or ruling out disease. If you notice changes in memory, thinking, or daily functioning, please consult a qualified healthcare professional. Do not delay seeking medical care or change your treatment based on this website."
+      ]
+    },
+    privacy: {
+      title: "Privacy information",
+      paragraphs: [
+        "No sign-in is required, and this website does not ask for your name, phone number, or email address. Your answers are processed only in memory on the current browser page and are never sent to a server, added to the URL, or saved to browser storage. Starting over, exiting the questionnaire, or closing the page clears your responses.",
+        "This website does not load third-party analytics or tracking scripts. If you choose to print or save a PDF summary, you manage that file yourself."
+      ]
+    }
+  },
+  "id": {
+    disclaimer: {
+      title: "Penafian medis",
+      paragraphs: [
+        "Situs ini menyediakan edukasi kesehatan, peninjauan mandiri gaya hidup, serta informasi perawatan umum terkait penyakit Alzheimer dan jenis demensia lainnya. Kuesioner disusun dari penelitian publik dan materi edukasi kesehatan, serta belum divalidasi secara klinis.",
+        "Hasil tidak boleh digunakan untuk diagnosis medis, skrining penyakit, prediksi risiko pribadi, keputusan pengobatan, atau menyingkirkan penyakit. Jika ada perubahan daya ingat, cara berpikir, atau kegiatan sehari-hari, konsultasikan dengan tenaga kesehatan yang berkualifikasi. Jangan menunda pemeriksaan medis atau mengubah pengobatan sendiri."
+      ]
+    },
+    privacy: {
+      title: "Informasi privasi",
+      paragraphs: [
+        "Situs ini tidak memerlukan masuk akun dan tidak meminta nama, nomor telepon, atau alamat email. Jawaban hanya diproses di memori halaman peramban saat ini, tidak dikirim ke server, tidak dimasukkan ke URL, dan tidak disimpan di penyimpanan peramban. Memulai ulang, keluar dari kuesioner, atau menutup halaman akan menghapus jawaban.",
+        "Situs ini tidak memuat pelacak analitik pihak ketiga. Jika Anda mencetak atau menyimpan ringkasan sebagai PDF, berkas tersebut Anda kelola sendiri."
+      ]
+    }
+  },
+  "vi": {
+    disclaimer: {
+      title: "Lưu ý y tế",
+      paragraphs: [
+        "Trang web này cung cấp kiến thức giáo dục sức khỏe, tự rà soát thói quen sinh hoạt và thông tin chăm sóc chung liên quan đến bệnh Alzheimer và các dạng sa sút trí tuệ khác. Bảng hỏi được biên soạn từ nghiên cứu công khai và tài liệu y tế, chưa được kiểm định lâm sàng.",
+        "Kết quả không được dùng để chẩn đoán y khoa, sàng lọc bệnh, dự báo nguy cơ cá nhân, quyết định điều trị hay loại trừ bệnh. Nếu có thay đổi về trí nhớ, tư duy hoặc sinh hoạt hằng ngày, hãy trao đổi với nhân viên y tế có chuyên môn. Không trì hoãn đi khám hoặc tự ý thay đổi điều trị."
+      ]
+    },
+    privacy: {
+      title: "Thông tin về quyền riêng tư",
+      paragraphs: [
+        "Trang web không yêu cầu đăng nhập và không thu thập họ tên, số điện thoại hay email. Câu trả lời chỉ được xử lý trong bộ nhớ trang trình duyệt hiện tại, không gửi lên máy chủ, không gắn vào URL và không lưu vào bộ nhớ trình duyệt. Làm lại, thoát bảng hỏi hoặc đóng trang sẽ xóa toàn bộ câu trả lời.",
+        "Trang web không tải công cụ phân tích hay theo dõi của bên thứ ba. Nếu bạn in hoặc lưu bản tóm tắt dạng PDF, tệp đó do bạn tự quản lý."
+      ]
+    }
+  },
+  "th": {
+    disclaimer: {
+      title: "ข้อจำกัดด้านการแพทย์",
+      paragraphs: [
+        "เว็บไซต์นี้ให้ความรู้ด้านสุขภาพ การทบทวนพฤติกรรมด้วยตนเอง และข้อมูลการดูแลทั่วไปเกี่ยวกับโรคอัลไซเมอร์และภาวะสมองเสื่อมรูปแบบอื่น แบบสอบถามจัดทำจากงานวิจัยที่เผยแพร่และสื่อสุขศึกษา ยังไม่ผ่านการตรวจสอบทางคลินิก",
+        "ผลที่ได้ห้ามนำไปใช้ในการวินิจฉัยโรค การคัดกรองโรค การทำนายความเสี่ยงส่วนบุคคล การตัดสินใจรักษา หรือการยืนยันว่าไม่มีโรค หากพบความเปลี่ยนแปลงด้านความจำ การคิด หรือการใช้ชีวิตประจำวัน โปรดปรึกษาบุคลากรทางการแพทย์ที่มีคุณวุฒิ และอย่าชะลอการพบแพทย์หรือปรับเปลี่ยนการรักษาด้วยตนเอง"
+      ]
+    },
+    privacy: {
+      title: "ข้อมูลความเป็นส่วนตัว",
+      paragraphs: [
+        "เว็บไซต์นี้ไม่ต้องเข้าสู่ระบบ และไม่ขอชื่อ หมายเลขโทรศัพท์ หรืออีเมล คำตอบจะถูกประมวลผลเฉพาะในหน่วยความจำของหน้าเบราว์เซอร์ปัจจุบัน ไม่ส่งไปยังเซิร์ฟเวอร์ ไม่แนบใน URL และไม่บันทึกลงพื้นที่จัดเก็บของเบราว์เซอร์ การเริ่มใหม่ ออกจากแบบสอบถาม หรือปิดหน้าเว็บจะล้างคำตอบทั้งหมด",
+        "เว็บไซต์นี้ไม่ได้โหลดเครื่องมือวิเคราะห์หรือติดตามจากบุคคลที่สาม หากคุณเลือกพิมพ์หรือบันทึกเป็น PDF ไฟล์นั้นจะอยู่ภายใต้การจัดการของคุณเอง"
+      ]
+    }
+  },
+  "ja": {
+    disclaimer: {
+      title: "医療上の免責事項",
+      paragraphs: [
+        "本サイトは、アルツハイマー病やその他の認知症に関する健康教育、生活習慣の振り返り、一般的なケア情報を提供しています。質問票は公開された研究や健康教育資料をもとに独自に作成しており、臨床的な妥当性は検証されていません。",
+        "結果を医学的診断、スクリーニング、個人の発症確率予測、治療方針の決定、または病気の除外に用いることはできません。記憶・思考・日常生活の変化がある場合は、資格を持つ医療専門職にご相談ください。本サイトの利用により受診を遅らせたり、自己判断で治療を変更したりしないでください。"
+      ]
+    },
+    privacy: {
+      title: "プライバシー情報",
+      paragraphs: [
+        "ログインは不要で、氏名・電話番号・メールアドレスを求めることはありません。回答は現在開いているブラウザ画面のメモリ内のみで処理され、サーバーへの送信、URL への付与、ブラウザストレージへの保存は行われません。やり直し・終了・ページを閉じる操作により回答は消去されます。",
+        "本サイトでは第三者の解析・追跡ツールを読み込んでいません。印刷や PDF 保存を行った場合、そのファイルはご自身で管理してください。"
+      ]
+    }
+  },
+  "ko": {
+    disclaimer: {
+      title: "의료 면책 안내",
+      paragraphs: [
+        "이 웹사이트는 알츠하이머병 및 기타 치매와 관련된 건강 교육, 생활 습관 자가 점검, 일반 건강 관리 정보를 제공합니다. 설문은 공개된 연구와 건강 교육 자료를 바탕으로 제작되었으며 임상적 검증을 거치지 않았습니다.",
+        "결과는 의학적 진단, 질환 선별, 개인의 발병 확률 예측, 치료 결정 또는 질환 배제에 사용할 수 없습니다. 기억력·사고력·일상생활에 변화가 있다면 자격을 갖춘 의료 전문가와 상담하시고, 이 사이트를 이유로 진료를 미루거나 치료를 임의로 변경하지 마세요."
+      ]
+    },
+    privacy: {
+      title: "개인정보 안내",
+      paragraphs: [
+        "로그인이 필요 없으며 이름, 전화번호, 이메일을 요구하지 않습니다. 응답은 현재 열려 있는 브라우저 페이지 메모리 내에서만 처리되며, 서버로 전송되거나 URL에 포함되거나 브라우저 저장소에 기록되지 않습니다. 다시 시작, 설문 종료 또는 페이지를 닫으면 응답이 모두 삭제됩니다.",
+        "이 사이트는 제3자 분석·추적 도구를 불러오지 않습니다. 인쇄 또는 PDF 저장 기능을 사용하는 경우 해당 파일은 사용자가 직접 관리합니다."
+      ]
+    }
+  },
+  "zh-Hans": {
+    disclaimer: {
+      title: "医疗免责声明",
+      paragraphs: [
+        "本网站提供阿尔茨海默病与其他痴呆症的健康教育、生活习惯自查及一般保健信息。问卷依据公开研究与健康教育资料自行编制，未经临床验证。",
+        "结果不得用于医疗诊断、疾病筛查、个人患病概率预测、治疗决策或排除疾病。如有记忆、思考或日常生活能力的变化，请咨询合格的医疗专业人员。请勿因使用本站而延误就医或自行更改治疗方案。"
+      ]
+    },
+    privacy: {
+      title: "隐私说明",
+      paragraphs: [
+        "本站无需登录，也不要求提供姓名、电话或电子邮箱。回答仅在浏览器当前页面内存中处理，不会发送至服务器、写入网址或保存至浏览器本地存储。重新开始、退出问卷或关闭页面即会清除本次作答。",
+        "本站未加载第三方分析追踪脚本。如您选择打印或另存为 PDF，文件由您自行管理。"
+      ]
+    }
+  }
 };

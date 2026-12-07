@@ -6,11 +6,15 @@ const feedback = document.querySelector('[data-form-feedback]');
 const next = document.querySelector('[data-next]');
 const back = document.querySelector('[data-back]');
 const printButton = document.querySelector('[data-print-btn]');
+const infoModal = document.querySelector('#info-modal');
+const infoModalTitle = document.querySelector('[data-modal-title]');
+const infoModalBody = document.querySelector('[data-modal-body]');
 const entries = [...document.querySelectorAll('[data-entry]')];
 const answers = new Map();
 let path;
 let position;
 let activeEntry;
+let activeModalKey = null;
 let language = 'zh-Hant';
 
 const message = key => messages[key][languageOrder.indexOf(language)];
@@ -83,9 +87,12 @@ const staticMessages = {
   '.wellness h2': 'care',
   '.evidence h2': 'sources',
   '[data-research-note]': 'researchNote',
+  '[data-faq-purpose]': 'faqPurpose',
+  '[data-faq-scope]': 'faqScope',
   '[data-footer-site]': 'site',
   '[data-footer-guidance]': 'watchNote',
-  '[data-footer-disclaimer]': 'disclaimer'
+  '[data-footer-disclaimer]': 'disclaimer',
+  '[data-modal-close-label]': 'closeDialog'
 };
 
 const staticContent = [
@@ -94,7 +101,7 @@ const staticContent = [
   [
     document.querySelector('[data-evidence-lead]'),
     ...document.querySelectorAll('.source-list a'),
-    ...document.querySelectorAll('.footer-links a')
+    ...document.querySelectorAll('.footer-links [data-modal]')
   ]
 ];
 
@@ -129,8 +136,29 @@ function setLanguage(value) {
     node.textContent = riskText(Number(node.dataset.riskCopy));
   });
   document.querySelector('#dementia-faq-title').textContent = riskText(6);
+  document.querySelector('.modal-icon-close')?.setAttribute('aria-label', message('closeDialog'));
+  if (infoModal?.open && activeModalKey) {
+    renderInfoModal(activeModalKey);
+  }
   if (!feedback.hidden) {
     feedback.textContent = message('selectOption');
+  }
+}
+
+function renderInfoModal(key) {
+  const doc = legalDocuments[language]?.[key] ?? legalDocuments['zh-Hant'][key];
+  if (!doc || !infoModal) return;
+  activeModalKey = key;
+  infoModalTitle.textContent = doc.title;
+  infoModalBody.innerHTML = doc.paragraphs.map(text => `<p>${escapeHtml(text)}</p>`).join('');
+}
+
+function openInfoModal(key) {
+  renderInfoModal(key);
+  if (typeof infoModal.showModal === 'function') {
+    infoModal.showModal();
+  } else {
+    infoModal.setAttribute('open', '');
   }
 }
 
@@ -388,6 +416,22 @@ function cognitiveReport() {
     note
   };
 }
+
+document.querySelectorAll('[data-modal]').forEach(button => {
+  button.addEventListener('click', () => openInfoModal(button.dataset.modal));
+});
+
+document.querySelectorAll('[data-modal-close]').forEach(button => {
+  button.addEventListener('click', () => infoModal?.close());
+});
+
+infoModal?.addEventListener('click', event => {
+  if (event.target === infoModal) infoModal.close();
+});
+
+infoModal?.addEventListener('close', () => {
+  activeModalKey = null;
+});
 
 const languageSelect = document.querySelector('#language');
 languageSelect.addEventListener('change', () => {
