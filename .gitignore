@@ -3,5 +3,7 @@ dist/
 outputs/
 
 # Local tools
+/.vscode/
+/.openai/
 .DS_Store
 Thumbs.db
